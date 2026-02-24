@@ -1,0 +1,12 @@
+Santiago Morales Cerón A00400130
+
+
+http://localhost:8080/iot-devices/listMeasurements
+agregar medicion:
+http://localhost:8080/iot-devices/addMeasurement
+Agregar dispositivo:
+http://localhost:8080/iot-devices/addDevice
+
+
+
+Hola profe, que pena pero en mi portatil no tenía Maven instalado ya que hoy me toco usar un computador que no es el mio personal porque el mio se me daño la semana pasada. Busque como compilar el proyecto sin instalar Maven y vi que se podia usar el Maven Wrapper que es un script que trae el proyecto y permite hacer mvnw.cmd clean package sin tener Maven en el PATH.
